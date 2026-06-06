@@ -7,11 +7,12 @@ third_party {
     type: HOMEPAGE
     value: "https://salsa.debian.org/debian/mime-support"
   }
-  url {
-    type: GIT
-    value: "https://salsa.debian.org/debian/mime-support/blob/debian/3.63/mime.types"
+  identifier {
+    type: "Git"
+    value: "https://salsa.debian.org/debian/mime-support.git"
+    version: "1ecb6baf2dd7d2605dd16421a5549aee42e9151a"
+    closest_version: "debian/3.63"
   }
-  version: "Debian/3.63"
   last_upgrade_date { year: 2025 month: 3 day: 5 }
   license_type: UNENCUMBERED
 }
